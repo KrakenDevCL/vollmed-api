@@ -1,0 +1,5 @@
+ALTER TABLE medicos ADD COLUMN telefono VARCHAR(20) NOT NULL;
+
+ALTER TABLE medicos ADD COLUMN activo TINYINT;
+
+UPDATE medicos SET activo = 1;

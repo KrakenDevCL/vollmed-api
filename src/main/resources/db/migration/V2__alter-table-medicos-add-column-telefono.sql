@@ -1,0 +1,3 @@
+-- Migration skippped/consolidated into V3 to fix history mismatch
+-- ALTER TABLE medicos ADD COLUMN activo TINYINT;
+-- UPDATE medicos SET activo = 1;
